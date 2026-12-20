@@ -5,6 +5,7 @@ A project repository for laptop.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `laptop.py`
